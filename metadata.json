@@ -1,0 +1,6 @@
+{
+  "name": "MoreSDR",
+  "description": "Professional Surveying Engineering System by Surveyor Shabana — SDR33/SDR20 Manager, CAD/DXF Viewer, Coordinate Converter (UTM, Egyptian ATM, MGRS), GPS/GNSS, OBS, Set-Out, Benchmark, Traverse & Survey Calculations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
